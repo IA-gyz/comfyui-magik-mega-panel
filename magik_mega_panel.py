@@ -70,7 +70,6 @@ class MagikMegaPanel:
                         "min": 1,
                         "max": 999999,
                         "step": 1,
-                        "widget": "magik_knob_int",
                     },
                 ),
                 # ── Batcheur controls ───────────────────────────────────────
